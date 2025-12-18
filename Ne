@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мій перший сайт</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ласкаво просимо на мій сайт!</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">Про мене</a></li>
+        <li><a href="#projects">Проєкти</a></li>
+        <li><a href="#contact">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>Про мене</h2>
+      <p>Я навчаюся веброзробці та створюю власні сайти.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Мої проєкти</h2>
+      <p>Тут будуть приклади робіт.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Контакти</h2>
+      <p>Email: example@gmail.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Мій сайт</p>
+  </footer>
+</body>
+</html>
